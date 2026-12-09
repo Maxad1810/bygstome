@@ -231,6 +231,11 @@ function balcRows(){
   if(b.posts){const h=Math.max(.5,top-.223);rows.push(['Stödstolpar 95x95 (balkong)','2 st','längd '+nf(h,1)+' m, till marken']);rows.push(['Plintar (balkong)','2 st','under stödstolparna']);}
   return rows;
 }
+function panelDim(){
+  if(!$('pm')||$('pm').value!=='e')return {t:22,w:145,cov:.12};
+  const t=Math.max(8,g0('pt')||22),w=Math.max(40,g0('pw')||145),c=Math.min(w,Math.max(30,g0('pcv')||w-25));
+  return {t,w,cov:c/1000};
+}
 function deckRing(){
   // Husets omkrets som en följd av raka sträckor, med vingarnas väggar insatta där de sitter.
   const wl=[g0('W1'),g0('W2'),g0('W3'),g0('W4')],L0=g0('W1'),B=g0('GB'),ents=[];
@@ -501,7 +506,7 @@ function calcCore(o){
     ['Ströläkt fasad 28×70',nf(fasStr,0)+' m','c/c 600 mm, stående · ger 28 mm luftspalt'],
     ['Insektsnät/ventilationsprofil',nf(per*2*1.05,1)+' m','nederkant och överkant, öppen luftspalt'],
     ...($('pd').value==='s'?[['Tvärläkt fasad 28×45',nf(per*pc(H/.6)*sp,0)+' m','c/c 600 mm, bär stående panel']]:[]),
-    ['Fasadpanel 22×145',nf(wallA*1.1*sp/.12,0)+' m',($('pd').value==='s'?'Stående · ':'Liggande · ')+nf(wallA*1.1*sp,1)+' m² med 10 % extra och spill'],
+    ['Fasadpanel '+panelDim().t+'×'+panelDim().w,nf(wallA*1.1*sp/panelDim().cov,0)+' m',($('pd').value==='s'?'Stående · ':'Liggande · ')+nf(wallA*1.1*sp,1)+' m² med 10 % extra och spill'],
     ...($('kn').checked?[['Hörnbrädor',nf(8)+' st','2 per hörn · längd '+nf(H,1)+' m']]:[])]],
    ['Tak',[
     ...roofFrame,

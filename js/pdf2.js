@@ -51,7 +51,7 @@ function pdfSectionPage(doc,head,PW,PH,M0,c){
     // etiketter (höger)
     const LX=U(.7),ly=i=>66+i*7.4;
     const items=[
-      [U(.011),V(wt+.3),'Fasadpanel 22 mm',($('pd').value==='s'?'st\u00e5ende':'liggande')],
+      [U(.011),V(wt+.3),'Fasadpanel '+panelDim().t+' mm',($('pd').value==='s'?'st\u00e5ende':'liggande')],
       [U(.036),V(wt+.22),'Luftspalt 28 mm','str\u00f6l\u00e4kt 28\u00d770 c/c 600, insektsn\u00e4t nedtill'],
       [U(.0545),V(wt+.14),'Vindskyddsskiva 9 mm'],
       [U(x1+dh/2),V(wt+.08),'Regel '+$('dim').value+' + isolering '+nf(dh*1000)+' mm','c/c '+nf(g0('cc')*1000)+' mm'],

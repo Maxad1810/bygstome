@@ -33,3 +33,8 @@ function init(){
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
+(function(){
+  function sync(){const m=document.getElementById('pm');if(!m)return;document.querySelectorAll('label.pmE').forEach(l=>{l.style.display=m.value==='e'?'':'none';});}
+  document.addEventListener('change',e=>{if(e.target&&e.target.id==='pm')sync();});
+  if(document.readyState!=='loading')sync();else document.addEventListener('DOMContentLoaded',sync);
+})();

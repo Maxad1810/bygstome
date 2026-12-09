@@ -187,7 +187,7 @@ function mkTex(vert,hex){
 function panelMat(w,h,std){
   const fcv=R3.fcOv||$('fc').value;
   if(R3.texColor!==fcv){R3.tex={v:mkTex(true,fcv),h:mkTex(false,fcv)};R3.pmat={};R3.texColor=fcv;}
-  const rx=std?Math.max(1,Math.round(w/.12)):1,ry=std?1:Math.max(1,Math.round(h/.12)),key=(std?'s':'l')+rx+'x'+ry;
+  const pcv=panelDim().cov,rx=std?Math.max(1,Math.round(w/pcv)):1,ry=std?1:Math.max(1,Math.round(h/pcv)),key=(std?'s':'l')+rx+'x'+ry;
   if(!R3.pmat[key]){
     const t=(std?R3.tex.v:R3.tex.h).clone();t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(rx,ry);t.needsUpdate=true;
     R3.pmat[key]=new THREE.MeshLambertMaterial({map:t});

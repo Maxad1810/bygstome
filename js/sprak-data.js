@@ -277,6 +277,12 @@ Lägg till|Add|Hinzufügen
 Eget material|Own material|Eigenes Material
 eget|own|eigen
 Ta bort raden|Remove row|Zeile entfernen
+Panelmått|Panel size|Paneldimension
+Standard 22×145|Standard 22×145|Standard 22×145
+Egna mått|Custom size|Eigene Maße
+Tjocklek (mm)|Thickness (mm)|Dicke (mm)
+Bredd (mm)|Width (mm)|Breite (mm)
+Täckande bredd (mm)|Cover width (mm)|Deckbreite (mm)
 `;
 
 /* Ord och fraser. Matchar hela ord (skiftlägesokänsligt). Längsta träff först. */
