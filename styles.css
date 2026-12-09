@@ -250,3 +250,8 @@ details.dd>summary{font-weight:600;font-size:14.5px}
 ::selection{background:var(--ring);color:inherit}
 a.bl{color:var(--accent)}
 input[type=checkbox],input[type=radio]{flex:none}
+.eget{margin:14px 0 4px;padding:14px;border:1px dashed var(--line);border-radius:10px;background:var(--soft)}
+.eget h3{margin:0 0 10px;font-size:14px}
+.eget .egrow{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr auto;gap:10px;align-items:end}
+.eget label{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted)}
+@media(max-width:720px){.eget .egrow{grid-template-columns:1fr 1fr}.eget .egrow label:first-child,.eget .egrow button{grid-column:1/-1}}

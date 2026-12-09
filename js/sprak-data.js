@@ -268,6 +268,15 @@ Ungefärliga mängder för planering. Kontrollera alltid dimensionering av bärl
 Sparade ritningar (0)|Saved drawings (0)|Gespeicherte Zeichnungen (0)
 Fönster|Window|Fenster
 Dörr|Door|Tür
+Lägg till eget material|Add your own material|Eigenes Material hinzufügen
+Namn|Name|Name
+Antal|Quantity|Menge
+Enhet|Unit|Einheit
+Pris per enhet (kr)|Price per unit (SEK)|Preis pro Einheit (SEK)
+Lägg till|Add|Hinzufügen
+Eget material|Own material|Eigenes Material
+eget|own|eigen
+Ta bort raden|Remove row|Zeile entfernen
 `;
 
 /* Ord och fraser. Matchar hela ord (skiftlägesokänsligt). Längsta träff först. */
