@@ -3,6 +3,9 @@
 window.SK_EXACT=`
 Stomkalkyl – materialberäkning för regelstomme|Stomkalkyl – timber frame material calculator|Stomkalkyl – Materialberechnung für Holzrahmenbau
 Stomkalkyl|Stomkalkyl|Stomkalkyl
+Materialberäkning för regelstomme|Timber frame material calculator|Materialberechnung für Holzrahmenbau
+Fäll ihop alla|Collapse all|Alle einklappen
+Visa alla|Show all|Alle anzeigen
 Räkna ut virke, skivor och isolering till en regelstomme. Fyll i husets mått – listan uppdateras direkt.|Calculate lumber, boards and insulation for a timber frame. Enter the size of the house – the list updates instantly.|Berechne Holz, Platten und Dämmung für einen Holzrahmenbau. Gib die Hausmaße ein – die Liste wird sofort aktualisiert.
 Vad ska du bygga?|What are you building?|Was möchtest du bauen?
 Hus|House|Haus

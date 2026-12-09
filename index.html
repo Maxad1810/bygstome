@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Stomkalkyl – materialberäkning för regelstomme</title>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="theme-color" content="#1f2928">
+<meta name="theme-color" content="#1d63b7">
 </head>
 <body>
+<header class="appbar"><div class="appbar-in"><div class="brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true" data-notr><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M6 15.5 16 7l10 8.5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><path d="M9.5 14v10.5M16 11.5v13M22.5 14v10.5M7.5 24.5h17" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><div><h1>Stomkalkyl</h1><span class="tag">Materialberäkning för regelstomme</span></div></div><div class="langsw"><label for="lang" class="langl" data-notr>🌐</label><select id="lang" aria-label="Språk / Language / Sprache" data-notr><option value="sv">Svenska</option><option value="en">English</option><option value="de">Deutsch</option></select></div></div></header>
 <div class="wrap">
-<div class="langsw"><label for="lang" class="langl" data-notr>🌐</label><select id="lang" aria-label="Språk / Language / Sprache" data-notr><option value="sv">Svenska</option><option value="en">English</option><option value="de">Deutsch</option></select></div>
-<h1>Stomkalkyl</h1>
+
 <p class="lead">Räkna ut virke, skivor och isolering till en regelstomme. Fyll i husets mått – listan uppdateras direkt.</p>
 <div class="grid">
 <div class="panel">
@@ -300,6 +300,7 @@
 <script src="js/live.js"></script>
 <script src="js/konto.js"></script>
 <script src="js/snett.js"></script>
+<script src="js/ui.js"></script>
 <script src="js/sprak-data.js"></script>
 <script src="js/sprak.js"></script>
 <script>if("serviceWorker"in navigator&&/^https:|^http:\/\/localhost/.test(location.origin)){navigator.serviceWorker.register("sw.js",{updateViaCache:"none"}).then(r=>r.update()).catch(()=>{});let had=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(had)location.reload();had=true;});}</script>
