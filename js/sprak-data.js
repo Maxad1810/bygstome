@@ -146,6 +146,7 @@ Snett tak: högsta sida|Sloping roof: highest side|Schrägdach: höchste Seite
 Baksidan|The back|Rückseite
 Framsidan|The front|Vorderseite
 Takvinkel (°)|Roof angle (°)|Dachneigung (°)
+Snett tak: höjd på högsta väggen (m)|Sloping roof: height of the highest wall (m)|Schrägdach: Höhe der höchsten Wand (m)
 Takfot, utsprång längs långsidan (m)|Eaves, overhang along the long side (m)|Traufe, Überstand an der Längsseite (m)
 Gavelutsprång, kortsidan (m)|Gable overhang, short side (m)|Giebelüberstand, Schmalseite (m)
 Snett tak: utsprång på högsta sidan (m)|Sloping roof: overhang on the highest side (m)|Schrägdach: Überstand an der höchsten Seite (m)
